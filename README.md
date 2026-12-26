@@ -68,6 +68,21 @@ A Python-based project exploring cryptocurrency price forecasting and data analy
 
 A practical project demonstrating browser automation and functional testing using Selenium.
 
+## Professional Certifications
+
+| Certification | Issuing Organization |
+|---|---|
+| Oracle Certified – OCI Architect Associate | Oracle |
+| SAP Certified – Backend Developer ABAP Cloud | SAP |
+| MongoDB Associate Developer – Python | MongoDB |
+| SAP Certified – Generative AI Developer | SAP |
+| Oracle Certified – Agentic AI Foundations Associate | Oracle |
+
+### Professional Learning
+
+- **CS50P: Introduction to Programming with Python** – Harvard University
+
+
 ## Engineering Focus
 
 - Enterprise application development
@@ -92,51 +107,3 @@ A practical project demonstrating browser automation and functional testing usin
 
 Open to professional opportunities in Software Engineering, Salesforce Development, Full-Stack Development, Backend Engineering and AI Application Development.
 
-
-
-# Hi, I'm Murali Krishna Danda
-
-### Software Developer | Salesforce | AI & Backend Development
-
-I'm a Computer Science Engineering student passionate about building practical software solutions, enterprise applications and intelligent systems.
-
-My interests include Salesforce development, backend engineering, artificial intelligence and problem-solving.
-
-[Visit My Portfolio](https://muralikrishnadanda-portfolio.netlify.app/)
-
-## Technical Skills
-
-**Programming:** Java, Python, JavaScript
-
-**Salesforce:** Apex, SOQL, Lightning Web Components, Flow, Salesforce CLI
-
-**Web Development:** React, HTML, CSS
-
-**AI & Machine Learning:** LangChain, LLMs, Streamlit
-
-**Developer Tools:** Git, GitHub, VS Code, Salesforce DX
-
-## Featured Projects
-
-| Project | Description |
-|---|---|
-| [HandsMen Threads](https://github.com/muralidanda0/HandsMenThreads) | Salesforce CRM for order management, customer loyalty and inventory automation. |
-| [Code Smell Detection](https://github.com/muralidanda0/code_smell_project) | Software code quality analysis using Python. |
-| [Code Reviewer](https://github.com/muralidanda0/code-reviewer) | Application focused on improving the code review process. |
-| [Crypto Price Forecasting](https://github.com/muralidanda0/crypto-price-forecasting) | Python-based cryptocurrency price forecasting project. |
-| [MedStock](https://github.com/muralidanda0/medstock) | Medical inventory management project. |
-
-## Areas of Interest
-
-- Enterprise application development
-- Salesforce CRM and business automation
-- Artificial intelligence and LLM applications
-- Backend development
-- Data structures and algorithms
-
-## Connect With Me
-
-
-- [GitHub](https://github.com/muralidanda0)
-
-Open to entry-level software development opportunities and collaborative projects.
